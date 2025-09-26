@@ -114,7 +114,7 @@ export default function Home() {
         </label>
         <br />
         <button type="submit" style={{ marginTop: "1rem", padding: "0.5rem 1rem" }}>
-          Descargar TXT
+          Descargar layout
         </button>
       </form>
     </div>
